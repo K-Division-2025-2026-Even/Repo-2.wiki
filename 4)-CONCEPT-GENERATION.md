@@ -1,18 +1,26 @@
 # 4.1 ESTABLISHING FUNCTIONS
 ## Garland Making Machine – Establishing Functions
 
-| Team 2 | Functions from User Perspective | Functions from Designer Perspective |
-|------|----------------------------------|------------------------------------|
-| 1 | Easy loading of flowers | Intake mechanism for flowers |
-| 2 | Start/stop machine operation | Control system with start/stop switch |
-| 3 | Continuous garland formation | Flower alignment and feeding system |
-| 4 | Strong thread binding | Thread feeding and stitching mechanism |
-| 5 | Adjustable garland length | Length control and measurement unit |
-| 6 | Safe machine operation | Protective casing and safety features |
-| 7 | Fast garland production | Motor driven automation system |
-| 8 | Easy removal of finished garland | Output collection and guiding tray |
-| 9 | Low effort operation | Ergonomic interface design |
-| 10 | Easy cleaning and maintenance | Modular components for maintenance |
+| team-2 | Functions from User Perspective | Functions from Designer Perspective |
+|-----------|--------------------------------|------------------------------------|
+| 1 | Make garlands automatically with minimum effort | Machine frame should support all components properly |
+| 2 | Produce around 10–15 garlands per hour | Motor should provide required motion to stitching mechanism |
+| 3 | Maintain uniform spacing between flowers | Guide channels should maintain alignment of flowers and thread |
+| 4 | Support garland lengths between 1–2 meters | Garland movement system should pull stitched garland forward |
+| 5 | Handle different types of flowers like jasmine and marigold | Hopper or tray design should allow proper flower loading |
+| 6 | Reject or allow removal of damaged flowers | Flower holding system should keep flowers stable during stitching |
+| 7 | Be simple and easy to operate | Component mounting should allow easy assembly and removal |
+| 8 | Be lightweight and easy to move | Compact structural design should reduce overall machine size |
+| 9 | Work continuously for longer hours | Base structure should provide overall stability to the machine |
+| 10 | Run using normal electric power supply with optional battery | Power supply arrangement should connect motor and switches |
+| 11 | Be safe to use with protective covers and emergency stop | Protective cover design should prevent accidental contact |
+| 12 | Take less time (2–3 minutes) to make one garland | Needle mechanism should move up and down for stitching |
+| 13 | Be affordable within ₹3000–₹5000 budget | Modular component layout should simplify maintenance |
+| 14 | Occupy less space (compact size) | Flower feeding mechanism should guide flowers correctly |
+| 15 | Be easy to clean and maintain | Thread supply system should provide continuous flow |
+| 16 | Produce properly stitched strong garlands | Knotting / fastening mechanism should secure flowers |
+| 17 | Give smooth continuous output without jamming | Roller / conveyor mechanism should ensure smooth transport |
+| 18 | Allow easy collection of finished garland | Output path design should enable proper garland collection |
 # 4.2 FUNCTION TREE
 <img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
 
