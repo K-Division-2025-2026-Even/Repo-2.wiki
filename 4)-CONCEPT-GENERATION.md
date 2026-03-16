@@ -14,8 +14,9 @@
 | 9 | Low effort operation | Ergonomic interface design |
 | 10 | Easy cleaning and maintenance | Modular components for maintenance |
 # 4.2 FUNCTION TREE
-<img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/bfd29b2e-93d3-47bd-aad3-586540347208" />
+<img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
 # 4.3 MORPHOLOGICAL CHART
+
 # 4.4 GENERATED CONCEPTS 
 <img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/d9e3ef68-3784-4a14-9920-846547d538b7" />
 
