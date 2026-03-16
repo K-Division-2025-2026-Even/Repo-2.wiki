@@ -24,40 +24,37 @@
 | Design | Objective | Score | Justification |
 |--------|-----------|-------|---------------|
 | 1 | Safety | datum | Manual needle operation involves direct human interaction and moderate risk. |
-| 1 | Ease of use | datum | Requires continuous manual effort like feeding flowers and pulling garland. |
-| 1 | Productivity | datum | Output depends fully on operator speed and is comparatively low. |
-| 1 | Cost | datum | Uses minimum components like manual lever, wooden frame and simple spool. |
-| 1 | Weight | datum | Simple wooden structure gives moderate overall weight. |
-| 1 | Use of standard parts | datum | Only few common parts like spool and blade are used. |
-| 1 | Power consumption | datum | Works manually and does not require electrical power. |
-| 1 | Durability | datum | Simple construction reduces mechanical failure chances. |
-| - |      -      |   -    |                             -                          |
+|   | Ease of use | datum | Requires continuous manual effort like feeding flowers and pulling garland. |
+|   | Productivity | datum | Output depends fully on operator speed and is comparatively low. |
+|   | Cost | datum | Uses minimum components like manual lever, wooden frame and simple spool. |
+|   | Weight | datum | Simple wooden structure gives moderate overall weight. |
+|   | Use of standard parts | datum | Only few common parts like spool and blade are used. |
+|   | Power consumption | datum | Works manually and does not require electrical power. |
+|   | Durability | datum | Simple construction reduces mechanical failure chances. |
 | 2 | Safety | + | Motor-driven needle reduces direct hand contact and injury risk. |
-| 2 | Ease of use | + | Hopper feeding and powered stitching reduce operator effort. |
-| 2 | Productivity | + | Continuous motor motion increases garland making speed. |
-| 2 | Cost | - | Motor and adaptor increase total manufacturing cost. |
-| 2 | Weight | + | 3D printed frame makes machine lighter and portable. |
-| 2 | Use of standard parts | + | Motor, adaptor and cutter are easily available. |
-| 2 | Power consumption | - | Requires electrical energy unlike manual datum. |
-| 2 | Durability | + | Controlled motion reduces sudden load variations. |
-| - |      -      |   -    |                             -                          |
+|   | Ease of use | + | Hopper feeding and powered stitching reduce operator effort. |
+|   | Productivity | + | Continuous motor motion increases garland making speed. |
+|   | Cost | - | Motor and adaptor increase total manufacturing cost. |
+|   | Weight | + | 3D printed frame makes machine lighter and portable. |
+|   | Use of standard parts | + | Motor, adaptor and cutter are easily available. |
+|   | Power consumption | - | Requires electrical energy unlike manual datum. |
+|   | Durability | + | Controlled motion reduces sudden load variations. |
 | 3 | Safety | + | Roller drive reduces manual pulling effort and improves safety. |
-| 3 | Ease of use | + | Automatic feeding reduces user intervention. |
-| 3 | Productivity | + | Rotary needle and motorized cutter improve output rate. |
-| 3 | Cost | - | Battery, rollers and cutter increase system cost. |
-| 3 | Weight | - | Additional subsystems increase machine mass. |
-| 3 | Use of standard parts | + | Bearings, rollers and motors are standard components. |
-| 3 | Power consumption | - | Battery charging and motors increase energy demand. |
-| 3 | Durability | + | Smooth rotary motion reduces wear and impact loads. |
-| - |      -      |   -    |                             -                          |
+|   | Ease of use | + | Automatic feeding reduces user intervention. |
+|   | Productivity | + | Rotary needle and motorized cutter improve output rate. |
+|   | Cost | - | Battery, rollers and cutter increase system cost. |
+|   | Weight | - | Additional subsystems increase machine mass. |
+|   | Use of standard parts | + | Bearings, rollers and motors are standard components. |
+|   | Power consumption | - | Battery charging and motors increase energy demand. |
+|   | Durability | + | Smooth rotary motion reduces wear and impact loads. |
 | 4 | Safety | - | Heated cutter and conveyor introduce higher operational risk. |
-| 4 | Ease of use | + | Fully automatic feeding simplifies operation. |
-| 4 | Productivity | + | Conveyor and vibratory feeding increase output rate. |
-| 4 | Cost | - | Automation components increase manufacturing cost. |
-| 4 | Weight | - | Conveyor and indexing mechanisms add weight. |
-| 4 | Use of standard parts | + | SMPS, belts and motors are widely available. |
-| 4 | Power consumption | - | Continuous automated working needs higher power. |
-| 4 | Durability | + | Automated working improves consistency and life. |
+|   | Ease of use | + | Fully automatic feeding simplifies operation. |
+|   | Productivity | + | Conveyor and vibratory feeding increase output rate. |
+|   | Cost | - | Automation components increase manufacturing cost. |
+|   | Weight | - | Conveyor and indexing mechanisms add weight. |
+|   | Use of standard parts | + | SMPS, belts and motors are widely available. |
+|   | Power consumption | - | Continuous automated working needs higher power. |
+|   | Durability | + | Automated working improves consistency and life. |
 
 ## 5.2 Selected Design
 
