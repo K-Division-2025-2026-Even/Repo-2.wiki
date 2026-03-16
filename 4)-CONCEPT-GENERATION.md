@@ -31,7 +31,7 @@
 
 ## DESIGN 1:
 <img width="181" height="209" alt="Screenshot 2026-03-17 001547" src="https://github.com/user-attachments/assets/3822d81f-d05c-4cc6-a096-6856e55c0cbc" />
-<img width="1536" height="1024" alt="ChatGPT Image Mar 17, 2026, 12_22_14 AM" src="https://github.com/user-attachments/assets/1f3fcab5-a481-4f1b-8222-7576fe5667e0" />
+
 
 ## DESIGN 2:
 <img width="154" height="207" alt="Screenshot 2026-03-17 002049" src="https://github.com/user-attachments/assets/daa77a0c-8d94-4f38-b801-28a305071cda" />
@@ -39,7 +39,7 @@
 
 DESIGN 3:
 <img width="156" height="210" alt="Screenshot 2026-03-17 002104" src="https://github.com/user-attachments/assets/d993a127-2904-4ced-9bd2-3ba061f0064f" />
-![WhatsApp Image 2026-03-17 at 1 30 33 AM](https://github.com/user-attachments/assets/c946a1d9-707b-4812-a2c5-b66c0de24e23)
+
 
 ## DESIGN 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
