@@ -1,4 +1,7 @@
 # PUGH CHART
+![WhatsApp Image 2026-03-16 at 11 40 46 PM](https://github.com/user-attachments/assets/cbd225ec-0f82-46d8-85a0-cb64cca8560a)
+
+
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
 ## 5.2 SELECTED DESIGN
 ## 5.3 PRODUCT ARCHITECHTURE
