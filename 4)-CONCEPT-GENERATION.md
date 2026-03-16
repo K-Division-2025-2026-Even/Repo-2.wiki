@@ -29,20 +29,27 @@
 
 ## 4.4 GENERATED CONCEPTS 
 
-## DESIGN 1:
+## concept 1:
 <img width="181" height="209" alt="Screenshot 2026-03-17 001547" src="https://github.com/user-attachments/assets/3822d81f-d05c-4cc6-a096-6856e55c0cbc" />
 
 
-## DESIGN 2:
+## concept 2:
 <img width="154" height="207" alt="Screenshot 2026-03-17 002049" src="https://github.com/user-attachments/assets/daa77a0c-8d94-4f38-b801-28a305071cda" />
 
 
-## DESIGN 3:
+## concept 3:
 <img width="156" height="210" alt="Screenshot 2026-03-17 002104" src="https://github.com/user-attachments/assets/d993a127-2904-4ced-9bd2-3ba061f0064f" />
 
 
-## DESIGN 4:
+## concept 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
 
+## DESIGN 1: 
+<img width="737" height="573" alt="Screenshot 2026-03-17 015224" src="https://github.com/user-attachments/assets/3557bf7b-4fdf-4101-abb6-33ac625bdd0a" />
 
-
+## DESIGN 2: 
+<img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
+## DESIGN 3: 
+<img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
+## DESIGN 4: 
+<img width="1252" height="642" alt="Screenshot 2026-03-17 014852" src="https://github.com/user-attachments/assets/f376945c-8e4b-46b7-9b3f-9fca81fa04bb" />
