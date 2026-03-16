@@ -2,7 +2,7 @@
 
 ## 5.0 Design Evaluation Table
 
-| Design Objectives       | Weights | Design 1 | Design 2 | Design 3 | Design 4 
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |--------------------------|:--------:|:--------:|:--------:|:--------:|:-----:|:
 | **Safety**               | 8 | Datum | - | + | + | 
 | **Ease of use**          | 7 | Datum |  | - | - |
