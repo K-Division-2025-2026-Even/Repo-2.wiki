@@ -2,19 +2,21 @@
 
 ## 5.0 Design Evaluation Table
 
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Safety** | 8 | datum | - | + | + |
-| **Ease to use** | 7 | datum | | - | - |
-| **Portability** | 6 | datum | + | - | - |
-| **Use of standard parts** | 4 | datum | - | + | + |
-| **Cost** | 8 | datum | + | - | + |
-| --- | --- | --- | --- | --- | --- |
-| **Score(+)** | | | 43 | 16 | 40 |
-| **Score (-)** | | | 16 | 43 | 19 |
-| **Total** | **33** | **0** | **27** | **-27** | **21** |
+| Design Objectives              | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|--------------------------------|---------|----------|----------|----------|----------|
+| Safety                         | 9       | datum    | +        | +        | -        |
+| Ease of use                    | 7       | datum    | +        | +        | +        |
+| Productivity (output rate)     | 8       | datum    | +        | +        | +        |
+| Cost                           | 10      | datum    | -        | -        | -        |
+| Weight                         | 6       | datum    | +        | -        | -        |
+| Use of standard parts          | 6       | datum    | +        | +        | +        |
+| Power consumption              | 4       | datum    | -        | -        | -        |
+| Durability                     | 6       | datum    | +        | +        | +        |
+| **Score (+)**                  |         |          | **137**  | **101**  | **65**   |
+| **Score (-)**                  |         |          | **18**   | **34**   | **63**   |
+| **Total**                      |         | **0**    | **119**  | **67**   | **2**    |
 
----
+
 
 ## 5.1 Justifications for Scores Given
 
