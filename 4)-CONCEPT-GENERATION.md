@@ -16,9 +16,8 @@
 # 4.2 FUNCTION TREE
 <img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
 # 4.3 MORPHOLOGICAL CHART
-
+![Uploading WhatsApp Image 2026-03-16 at 9.19.07 PM.jpeg…]()
 # 4.4 GENERATED CONCEPTS 
-<img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/d9e3ef68-3784-4a14-9920-846547d538b7" />
 
 ## DESIGN 1:
 ## DESIGN 2:
