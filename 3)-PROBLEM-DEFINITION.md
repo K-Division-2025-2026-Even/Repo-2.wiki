@@ -1,6 +1,7 @@
 # NEED STATEMENT
 garland making machine
 
+## 3.1 QUESTION AND ANSWER
 | Questions | Answers | Objective | Function | Constraint |
 |-----------|---------|-----------|----------|------------|
 | what type of frame is used? | we are going to use plastic frames | Objective |  |  |
@@ -23,6 +24,8 @@ garland making machine
 | Should it self clean or manual clean? | It should allow manual cleaning for easy maintenance. | objective |  |  |
 | Safety concerns? | The machine should have protective covers and an emergency stop switch. | objective |  |  |
 | what is average garland length? | average garland length should be 1 meter |  |  | constraint |
+
+
 ## 3.1 QUESTION AND ANSWER
 ## 3.2 BASIC SURVEY AND REQUIREMENTS 
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
