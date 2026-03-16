@@ -35,7 +35,7 @@
 
 ## DESIGN 2:
 <img width="154" height="207" alt="Screenshot 2026-03-17 002049" src="https://github.com/user-attachments/assets/daa77a0c-8d94-4f38-b801-28a305071cda" />
-![2](https://github.com/user-attachments/assets/396ddedf-7670-4232-9616-43e2a6f87c09)
+
 
 DESIGN 3:
 <img width="156" height="210" alt="Screenshot 2026-03-17 002104" src="https://github.com/user-attachments/assets/d993a127-2904-4ced-9bd2-3ba061f0064f" />
@@ -43,5 +43,5 @@ DESIGN 3:
 
 ## DESIGN 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
-![4](https://github.com/user-attachments/assets/5f210afc-5b60-40ee-beab-e79ccef1743f)
+
 
