@@ -18,39 +18,28 @@
 
 ## 5.1 Justifications for Scores Given
 
-| **Design No.** | **Objective** | **Score Allocated** | **Justification for the Score** |
-|----------------|---------------|---------------------|----------------------------------|
-| **1(Datum)** | Safety | 0 | Datum |
-|  | Ease of Use | 0 | Datum |
-|  | Portability | 0 | Datum |
-|  | Use of Standard Parts | 0 | Datum |
-|  | Cost | 0 | Datum |
-| **2** | Safety | +9 | Proximity sensors detect objects precisely and can stop the system instantly if an obstruction occurs. |
-|  | Ease of Use | +7 | Conveyor + LCD display give better visibility and easier user feedback. |
-|  | Portability | -5 | Gear and belt systems are compact and lighter, improving portability. |
-|  | Use of Standard Parts | 0 | Uses DC motor, limit switch, and LCD — also standard but not more advantageous. |
-|  | Cost | +6 | Cheaper setup due to DC motor and gear mechanism. |
-| **3** | Safety | -9 | Infrared sensors are more affected by light/dust interference, reducing reliability and safety. |
-|  | Ease of Use | -7 | Manual loading and remote operation make the system less convenient. |
-|  | Portability |  0 | Manual load is simple but actuator adds weight — roughly same overall. |
-|  | Use of Standard Parts | +6 | Linear actuator and remote components are costlier and less standard. |
-|  | Cost | -6 | Infrared + actuator + remote make this the costliest option. |
-| **4** | Safety | -9 | Locked switch and sensors improve safety, but exposed rollers may need shielding. |
-|  | Ease of Use | --7 | Sensor automation and speaker feedback help usability; mechanical parts may need clear instructions. |
-|  | Portability | +5 | Integrated components make it bulky; not easily portable without modular design. |
-|  | Use of Standard Parts | +6 | Uses common components like servo motors and sensors — good for sourcing and maintenance. |
-|  | Cost | -6 | Standard electronics help control cost, but multiple motors and custom parts may raise expenses. |
-| **5** | Safety | +9 | The DC motor and crushing mechanism appear exposed, posing a risk of injury. |
-|  | Ease of Use | --7 | No clear user interface or feedback system beyond a basic LED indicator. |
-|  | Portability | +5 | The design seems compact and self-contained, with a conveyor and tray integrated into a single frame. |
-|  | Use of Standard Parts | --6 | Lack of modularity could make repairs or replacements more difficult. |
-|  | Cost | -6 | Custom fabrication of the crusher and frame adds to manufacturing expense. |
-| **6** | Safety | ++ | Provides controlled, predictable linear motion that is easy to guard and prevents accidental contact. |
-|  | Ease of Use | ++|Simple single-motor operation makes the crusher automatic and user-friendly.  |
-|  | Portability | 0 | Compact, lightweight mechanism allows easy transport and installation |
-|  | Use of Standard Parts | + | Uses common motors, bearings, rods, and fasteners that are easily available and replaceable. |
-|  | Cost | - | Although the design is low-cost initially, if the mechanism needs to handle heavier-duty crushing (for large metal cans, for example), you may need to upgrade components (stronger materials, higher-torque motors, etc.), which increases the cost over time. |
-
+| Design No. | Objective | Score Allocated | Justification for the Score |
+| :--- | :--- | :---: | :--- |
+| **1** | Safety | datum | This design is used as the reference for comparison, so its safety level is considered the baseline. |
+| **1** | Ease to use | datum | This design is treated as the base model, so ease of use is taken as the reference. |
+| **1** | Portability | datum | Portability is used as a baseline to compare other designs. |
+| **1** | Use of standard parts | datum | Standard parts usage is considered the reference level. |
+| **1** | Cost | datum | Cost is used as a base value to compare other designs. |
+| **2** | Safety | - | The foot-operated crushing mechanism can cause accidental operation or foot injury, so safety is slightly lower than the datum design. |
+| **2** | Ease to use | + | Using a foot pedal allows hands-free operation, making the machine easier to operate. |
+| **2** | Portability | + | The design structure is simple and compact, so it can be moved easily. |
+| **2** | Use of standard parts | - | This design requires special guide tracks and custom components, so it uses fewer standard parts. |
+| **2** | Cost | + | The mechanism is simple and requires fewer materials, which helps reduce the manufacturing cost. |
+| **3** | Safety | + | The gravity-based crushing system reduces direct manual force, making the operation safer. |
+| **3** | Ease to use | - | The crushing plate must be reloaded manually after each operation, making it less convenient to use. |
+| **3** | Portability | - | The structure is large and heavy, so it is less portable. |
+| **3** | Use of standard parts | + | The design mainly uses simple guide bars and mechanical components, which are standard parts. |
+| **3** | Cost | - | The heavy structure and additional components increase the overall cost. |
+| **4** | Safety | + | The lever mechanism provides controlled crushing force, which improves operator safety. |
+| **4** | Ease to use | - | The user must apply manual force using the lever, which makes it slightly harder to operate compared to some other designs. |
+| **4** | Portability | - | The vertical frame structure makes the machine bulky and less portable. |
+| **4** | Use of standard parts | + | The mechanism uses common parts such as levers, hinges, and guide tracks, which are standard components. |
+| **4** | Cost | + | The design is mechanically simple, so the manufacturing cost remains low. |
 ---
 
 ## 5.2 Selected Design
