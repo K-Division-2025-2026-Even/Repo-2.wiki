@@ -30,6 +30,17 @@ garland making machine
 ## 3.2 BASIC SURVEY AND REQUIREMENTS 
 The basic survey helped identify the problems of manual garland making and the needs of users. Based on these observations, the garland making machine should be simple, portable, affordable, and capable of producing garlands quickly while maintaining uniform quality.
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
+| Answers |
+|---------|
+| we are going to use plastic frames |
+| no machine doesn't have speed control |
+| The machine will be semi-automatic to keep the design simple and affordable |
+| yes it can operate for longer hours |
+| The machine should be movable for easy transportation |
+| The machine should be simple and user-friendly |
+| The machine can use electric wire supply with optional battery |
+| It should allow manual cleaning for easy maintenance |
+| The machine should have protective covers and an emergency stop switch |
 ### PROBLEM DEFINITION VERSION 1.1
 ## 3.4 IDENTIFY CONSTRAINTS
 ### PROBLEM DEFINITION VERSION 1.2
