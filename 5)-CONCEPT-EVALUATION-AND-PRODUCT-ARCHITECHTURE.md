@@ -19,44 +19,45 @@
 
 
 ## 5.1 Justifications for Scores Given
+## Task 3: Justification for the Scores Given
 
-| Design No. | Objective                     | Score Allocated | Justification for the Score |
-|------------|------------------------------|-----------------|-----------------------------|
-| 1 | Safety | datum | Baseline because manual needle operation involves direct human interaction and moderate risk is present. |
-| 1 | Ease of use | datum | Baseline as operation requires continuous manual effort like feeding flowers and pulling garland. |
-| 1 | Productivity (output rate) | datum | Baseline since garland production rate depends fully on operator speed and is comparatively low. |
-| 1 | Cost | datum | Baseline because this concept uses minimum components like manual lever, wooden frame and simple spool system. |
-| 1 | Weight | datum | Baseline as wooden and simple structure gives moderate machine weight without additional mechanisms. |
-| 1 | Use of standard parts | datum | Baseline since only few common components like thread spool and blade are used. |
-| 1 | Power consumption | datum | Baseline because machine does not require electrical power and works manually. |
-| 1 | Durability | datum | Baseline as simple construction reduces chances of mechanical failure but depends on operator handling. |
+| Design | Objective | Score | Justification |
+|--------|-----------|-------|---------------|
+| 1 | Safety | datum | Manual needle operation involves direct human interaction and moderate risk. |
+| 1 | Ease of use | datum | Requires continuous manual effort like feeding flowers and pulling garland. |
+| 1 | Productivity | datum | Output depends fully on operator speed and is comparatively low. |
+| 1 | Cost | datum | Uses minimum components like manual lever, wooden frame and simple spool. |
+| 1 | Weight | datum | Simple wooden structure gives moderate overall weight. |
+| 1 | Use of standard parts | datum | Only few common parts like spool and blade are used. |
+| 1 | Power consumption | datum | Works manually and does not require electrical power. |
+| 1 | Durability | datum | Simple construction reduces mechanical failure chances. |
 
 | 2 | Safety | + | Motor-driven needle reduces direct hand contact and injury risk. |
 | 2 | Ease of use | + | Hopper feeding and powered stitching reduce operator effort. |
-| 2 | Productivity (output rate) | + | Continuous motor motion increases garland making speed. |
-| 2 | Cost | - | Addition of motor and power adaptor increases overall cost. |
-| 2 | Weight | + | Full 3D printed frame makes the machine lighter and portable. |
-| 2 | Use of standard parts | + | DC motor, blade cutter and adaptor are easily available standard components. |
-| 2 | Power consumption | - | Machine requires electrical energy unlike manual datum. |
-| 2 | Durability | + | Controlled mechanical motion reduces sudden manual load variations. |
+| 2 | Productivity | + | Continuous motor motion increases garland making speed. |
+| 2 | Cost | - | Motor and adaptor increase total manufacturing cost. |
+| 2 | Weight | + | 3D printed frame makes machine lighter and portable. |
+| 2 | Use of standard parts | + | Motor, adaptor and cutter are easily available. |
+| 2 | Power consumption | - | Requires electrical energy unlike manual datum. |
+| 2 | Durability | + | Controlled motion reduces sudden load variations. |
 
-| 3 | Safety | + | Roller drive reduces manual pulling and improves operational safety. |
-| 3 | Ease of use | + | Automatic feeding and powered movement reduce user intervention. |
-| 3 | Productivity (output rate) | + | Rotary needle and motorized cutter enable faster continuous operation. |
-| 3 | Cost | - | Additional mechanisms like battery, rollers and cutter increase cost. |
-| 3 | Weight | - | Extra subsystems increase overall structural mass. |
-| 3 | Use of standard parts | + | Bearings, rollers and motors are standard industrial components. |
-| 3 | Power consumption | - | Battery charging and motor usage increase energy demand. |
-| 3 | Durability | + | Smooth rotary mechanisms reduce impact loads and wear. |
+| 3 | Safety | + | Roller drive reduces manual pulling effort and improves safety. |
+| 3 | Ease of use | + | Automatic feeding reduces user intervention. |
+| 3 | Productivity | + | Rotary needle and motorized cutter improve output rate. |
+| 3 | Cost | - | Battery, rollers and cutter increase system cost. |
+| 3 | Weight | - | Additional subsystems increase machine mass. |
+| 3 | Use of standard parts | + | Bearings, rollers and motors are standard components. |
+| 3 | Power consumption | - | Battery charging and motors increase energy demand. |
+| 3 | Durability | + | Smooth rotary motion reduces wear and impact loads. |
 
-| 4 | Safety | - | Heated cutter and conveyor introduce higher risk due to moving and hot parts. |
-| 4 | Ease of use | + | Fully automatic feeding and movement simplify operation. |
-| 4 | Productivity (output rate) | + | Continuous vibratory feeding and conveyor improve output rate. |
-| 4 | Cost | - | Multiple automation components increase manufacturing cost. |
-| 4 | Weight | - | Belt conveyor and indexing system add to machine weight. |
-| 4 | Use of standard parts | + | SMPS, belts and motors are widely available standard parts. |
-| 4 | Power consumption | - | Continuous automated operation requires higher electrical power. |
-| 4 | Durability | + | Steady automated working reduces misuse and improves consistency. |
+| 4 | Safety | - | Heated cutter and conveyor introduce higher operational risk. |
+| 4 | Ease of use | + | Fully automatic feeding simplifies operation. |
+| 4 | Productivity | + | Conveyor and vibratory feeding increase output rate. |
+| 4 | Cost | - | Automation components increase manufacturing cost. |
+| 4 | Weight | - | Conveyor and indexing mechanisms add weight. |
+| 4 | Use of standard parts | + | SMPS, belts and motors are widely available. |
+| 4 | Power consumption | - | Continuous automated working needs higher power. |
+| 4 | Durability | + | Automated working improves consistency and life. |
 
 ## 5.2 Selected Design
 
