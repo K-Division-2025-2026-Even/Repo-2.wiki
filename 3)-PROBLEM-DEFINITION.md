@@ -26,7 +26,7 @@ garland making machine
 | what is average garland length? | average garland length should be 1 meter |  |  | constraint |
 
 
-## 3.1 QUESTION AND ANSWER
+
 ## 3.2 BASIC SURVEY AND REQUIREMENTS 
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 ### PROBLEM DEFINITION VERSION 1.1
