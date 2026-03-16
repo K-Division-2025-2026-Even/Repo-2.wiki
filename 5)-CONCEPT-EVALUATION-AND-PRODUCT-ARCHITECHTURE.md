@@ -21,25 +21,25 @@
 | Design No. | Objective | Score Allocated | Justification for the Score |
 | :--- | :--- | :---: | :--- |
 | **1** | Safety | datum | This design is used as the reference for comparison, so its safety level is considered the baseline. |
-| **1** | Ease to use | datum | This design is treated as the base model, so ease of use is taken as the reference. |
-| **1** | Portability | datum | Portability is used as a baseline to compare other designs. |
-| **1** | Use of standard parts | datum | Standard parts usage is considered the reference level. |
-| **1** | Cost | datum | Cost is used as a base value to compare other designs. |
+|       | Ease to use | datum | This design is treated as the base model, so ease of use is taken as the reference. |
+|       | Portability | datum | Portability is used as a baseline to compare other designs. |
+|       | Use of standard parts | datum | Standard parts usage is considered the reference level. |
+|       | Cost | datum | Cost is used as a base value to compare other designs. |
 | **2** | Safety | - | The foot-operated crushing mechanism can cause accidental operation or foot injury, so safety is slightly lower than the datum design. |
-| **2** | Ease to use | + | Using a foot pedal allows hands-free operation, making the machine easier to operate. |
-| **2** | Portability | + | The design structure is simple and compact, so it can be moved easily. |
-| **2** | Use of standard parts | - | This design requires special guide tracks and custom components, so it uses fewer standard parts. |
-| **2** | Cost | + | The mechanism is simple and requires fewer materials, which helps reduce the manufacturing cost. |
+|       | Ease to use | + | Using a foot pedal allows hands-free operation, making the machine easier to operate. |
+|       | Portability | + | The design structure is simple and compact, so it can be moved easily. |
+|       | Use of standard parts | - | This design requires special guide tracks and custom components, so it uses fewer standard parts. |
+|       | Cost | + | The mechanism is simple and requires fewer materials, which helps reduce the manufacturing cost. |
 | **3** | Safety | + | The gravity-based crushing system reduces direct manual force, making the operation safer. |
-| **3** | Ease to use | - | The crushing plate must be reloaded manually after each operation, making it less convenient to use. |
-| **3** | Portability | - | The structure is large and heavy, so it is less portable. |
-| **3** | Use of standard parts | + | The design mainly uses simple guide bars and mechanical components, which are standard parts. |
-| **3** | Cost | - | The heavy structure and additional components increase the overall cost. |
+|       | Ease to use | - | The crushing plate must be reloaded manually after each operation, making it less convenient to use. |
+|       | Portability | - | The structure is large and heavy, so it is less portable. |
+|       | Use of standard parts | + | The design mainly uses simple guide bars and mechanical components, which are standard parts. |
+|       | Cost | - | The heavy structure and additional components increase the overall cost. |
 | **4** | Safety | + | The lever mechanism provides controlled crushing force, which improves operator safety. |
-| **4** | Ease to use | - | The user must apply manual force using the lever, which makes it slightly harder to operate compared to some other designs. |
-| **4** | Portability | - | The vertical frame structure makes the machine bulky and less portable. |
-| **4** | Use of standard parts | + | The mechanism uses common parts such as levers, hinges, and guide tracks, which are standard components. |
-| **4** | Cost | + | The design is mechanically simple, so the manufacturing cost remains low. |
+|       | Ease to use | - | The user must apply manual force using the lever, which makes it slightly harder to operate compared to some other designs. |
+|       | Portability | - | The vertical frame structure makes the machine bulky and less portable. |
+|       | Use of standard parts | + | The mechanism uses common parts such as levers, hinges, and guide tracks, which are standard components. |
+|       | Cost | + | The design is mechanically simple, so the manufacturing cost remains low. |
 ---
 
 ## 5.2 Selected Design
@@ -47,50 +47,77 @@
 ## 5.3 Product Architecture
 
 ## 5.4 Function Clustering
-
-![Function Clustering Diagram](https://github.com/user-attachments/assets/51ce7642-17a0-4794-ab38-a90a878f8a6f)
-
----
+<img width="437" height="534" alt="Screenshot 2026-03-17 000614" src="https://github.com/user-attachments/assets/6ba79df2-09fe-49f1-a50a-54a4be71a159" />
 
 ## 5.5 Subsystem List
-
-| **SL. No.** | **Subsystem** |
-|:------------:|---------------|
-| 1 | Can handling unit |
-| 2 | Crushing unit |
-| 3 | Cans disposing unit |
-| 4 | Process terminating unit |
+| SL. No. | Subsystem |
+| :---: | :--- |
+| 1 | Flower feeding system |
+| 2 | Flower positioning system |
+| 3 | Thread supply system |
+| 4 | Needle stitching system |
+| 5 | Garland transport system |
+| 6 | Cutting system |
+| 7 | Output collection system |
+| 8 | Frame & support structure |
+| 9 | Power supply |
 
 ---
 
 ## 5.6 Interaction Between Subsystems
 
-### 5.6.1 Interaction Tables
+### 5.6.1
+| Subsystem 1 | Subsystem 2 | Subsystem 5 |
+| :--- | :--- | :--- |
+| **Spatial** | Feeder outlet aligned with holding clamp position | Feeding zone located before transport rollers |
+| **Data** | Operator adjusts feed rate based on holding capacity | Feeding stops when transport is paused |
+| **Material** | Flowers transferred from feeder to holder | Loose flowers enter garland path |
 
-<table border="1" cellspacing="0" cellpadding="8">
-  <tr><th>Subsystem 1</th><th>Subsystem 2</th><th>Subsystem 3</th><th>Subsystem 4</th></tr>
-  <tr><td>Spatial</td><td></td><td></td><td></td></tr>
-  <tr><td>Data</td><td></td><td>✔</td><td></td></tr>
-  <tr><td>Material</td><td>✔</td><td></td><td>✔</td></tr>
-</table>
+### 5.6.2
+| Subsystem 2 | Subsystem 4 | Subsystem 8 |
+| :--- | :--- | :--- |
+| **Spatial** | Holder fixes flower at stitching point | Holder mounted rigidly on structure |
+| **Data** | Stitch cycle starts after proper positioning | Alignment maintained through structural design |
+| **Material** | Flower is penetrated by needle & thread | Mechanical load transferred to frame |
 
-<table border="1" cellspacing="0" cellpadding="8">
-  <tr><th>Subsystem 2</th><th>Subsystem 1</th><th>Subsystem 3</th><th>Subsystem 4</th></tr>
-  <tr><td>Spatial</td><td></td><td></td><td></td></tr>
-  <tr><td>Data</td><td>✔</td><td>✔</td><td>✔</td></tr>
-  <tr><td>Material</td><td></td><td></td><td></td></tr>
-</table>
+### 5.6.3
+| Subsystem 3 | Subsystem 4 | Subsystem 9 |
+| :--- | :--- | :--- |
+| **Spatial** | Spool placed near needle path | Motor rotation influences spool unwinding |
+| **Data** | Thread tension adjusted during stitching | Speed variation changes thread consumption |
+| **Material** | Thread supplied continuously for garland | Energy converted into thread motion |
 
-<table border="1" cellspacing="0" cellpadding="8">
-  <tr><th>Subsystem 3</th><th>Subsystem 1</th><th>Subsystem 2</th><th>Subsystem 4</th></tr>
-  <tr><td>Spatial</td><td></td><td></td><td></td></tr>
-  <tr><td>Data</td><td></td><td></td><td></td></tr>
-  <tr><td>Material</td><td>✔</td><td>✔</td><td>✔</td></tr>
-</table>
+### 5.6.4
+| Subsystem 4 | Subsystem 5 | Subsystem 6 |
+| :--- | :--- | :--- |
+| **Spatial** | Needle zone before pulling rollers | Stitching defines cutting location |
+| **Data** | Pull starts after stitch completion | Stitch count decides cut timing |
+| **Material** | Stitched garland moves forward | Garland passed for separation |
 
-<table border="1" cellspacing="0" cellpadding="8">
-  <tr><th>Subsystem 4</th><th>Subsystem 1</th><th>Subsystem 2</th><th>Subsystem 3</th></tr>
-  <tr><td>Spatial</td><td></td><td></td><td></td></tr>
-  <tr><td>Data</td><td></td><td></td><td></td></tr>
-  <tr><td>Material</td><td>✔</td><td>✔</td><td>✔</td></tr>
-</table>.
+### 5.6.5
+| Subsystem 5 | Subsystem 6 | Subsystem 7 |
+| :--- | :--- | :--- |
+| **Spatial** | Roller path leads to blade | Transport outlet near collection tray |
+| **Data** | Movement stops during cutting | Operator monitors garland length |
+| **Material** | Garland positioned for cutting | Finished garland delivered |
+
+### 5.6.6
+| Subsystem 6 | Subsystem 7 | Subsystem 9 |
+| :--- | :--- | :--- |
+| **Spatial** | Cutter placed above tray | Power unit positioned near cutting mechanism for easy actuation. |
+| **Data** | Cutting action triggered manually / automatically | Power control signal determines cutter ON/OFF timing. |
+| **Material** | Garland segment falls into tray | Electrical / mechanical energy supplied to perform cutting action. |
+
+### 5.6.7
+| Subsystem 7 | Subsystem 8 | Subsystem 9 |
+| :--- | :--- | :--- |
+| **Spatial** | Tray fixed to machine base | Output tray located away from power components for safe collection. |
+| **Data** | Collection capacity monitored | Operator may switch off power after tray is filled. |
+| **Material** | Weight transferred to structure | No direct material transfer; only finished garland handling after powered operations. |
+
+### 5.6.8
+| Subsystem 8 | Subsystem 9 | Subsystem 9 (cont.) |
+| :--- | :--- | :--- |
+| **Spatial** | Motor mounted on frame | Frame provides mounting space and alignment support for power unit. |
+| **Data** | Vibrations controlled by structure | Structural rigidity helps maintain stable motor performance. |
+| **Material** | Load & force distribution | Motor weight and vibration loads are absorbed by the frame structure. |
