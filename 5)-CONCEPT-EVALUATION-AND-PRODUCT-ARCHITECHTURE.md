@@ -2,16 +2,16 @@
 
 ## 5.0 Design Evaluation Table
 
-| Design Objectives       | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 | Design 6 |
-|--------------------------|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-| **Safety**               | 9 | Datum | + | - | - | + |  ++  |
-| **Ease of use**          | 7 | Datum | + | - | - | -- |  ++ |
-| **Portability**          | 5 | Datum | - | 0 | + | +  |   0  |
-| **Use of standard parts**| 6 | Datum | 0 | + | + | -- | + |
-| **Cost**                 | 6 | Datum | + | - | - | - |  - |
-| **Score (+)**            |   |   0 | 22 | 6 | +11 | +20 | +38 |
-| **Score (-)**            |   |   0 | -5 | -22 | -22 | -32 | -6 |
-| **Total**                |   |   0 | 17 | -16 | -11 | -12 | 32 |
+| Design Objectives       | Weights | Design 1 | Design 2 | Design 3 | Design 4 
+|--------------------------|:--------:|:--------:|:--------:|:--------:|:-----:|:
+| **Safety**               | 8 | Datum | - | + | + | 
+| **Ease of use**          | 7 | Datum |  | - | - |
+| **Portability**          | 6 | Datum | + | - | - | 
+| **Use of standard parts**| 4 | Datum | - | + | + | 
+| **Cost**                 | 8 | Datum | + | - | + | 
+| **Score (+)**            |   |   0 | 43 | 16 | 40 |
+| **Score (-)**            |   |   0 | 16 | -43 | 19 |
+| **Total**                |   |   0 | 27 | -27 | 21 |
 
 ---
 
