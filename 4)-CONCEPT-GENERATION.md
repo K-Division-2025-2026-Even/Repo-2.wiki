@@ -43,6 +43,6 @@
 
 ## DESIGN 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
-![4](https://github.com/user-attachments/assets/54b61786-9520-4319-bf86-4fcdb16b20b4)
+
 
 
