@@ -20,29 +20,44 @@
 
 ## 5.1 Justifications for Scores Given
 
-| Design No. | Objective | Score Allocated | Justification for the Score |
-| :--- | :--- | :---: | :--- |
-| **1** | Safety | datum | This design is used as the reference for comparison, so its safety level is considered the baseline. |
-|       | Ease to use | datum | This design is treated as the base model, so ease of use is taken as the reference. |
-|       | Portability | datum | Portability is used as a baseline to compare other designs. |
-|       | Use of standard parts | datum | Standard parts usage is considered the reference level. |
-|       | Cost | datum | Cost is used as a base value to compare other designs. |
-| **2** | Safety | - | The foot-operated crushing mechanism can cause accidental operation or foot injury, so safety is slightly lower than the datum design. |
-|       | Ease to use | + | Using a foot pedal allows hands-free operation, making the machine easier to operate. |
-|       | Portability | + | The design structure is simple and compact, so it can be moved easily. |
-|       | Use of standard parts | - | This design requires special guide tracks and custom components, so it uses fewer standard parts. |
-|       | Cost | + | The mechanism is simple and requires fewer materials, which helps reduce the manufacturing cost. |
-| **3** | Safety | + | The gravity-based crushing system reduces direct manual force, making the operation safer. |
-|       | Ease to use | - | The crushing plate must be reloaded manually after each operation, making it less convenient to use. |
-|       | Portability | - | The structure is large and heavy, so it is less portable. |
-|       | Use of standard parts | + | The design mainly uses simple guide bars and mechanical components, which are standard parts. |
-|       | Cost | - | The heavy structure and additional components increase the overall cost. |
-| **4** | Safety | + | The lever mechanism provides controlled crushing force, which improves operator safety. |
-|       | Ease to use | - | The user must apply manual force using the lever, which makes it slightly harder to operate compared to some other designs. |
-|       | Portability | - | The vertical frame structure makes the machine bulky and less portable. |
-|       | Use of standard parts | + | The mechanism uses common parts such as levers, hinges, and guide tracks, which are standard components. |
-|       | Cost | + | The design is mechanically simple, so the manufacturing cost remains low. |
----
+
+| Design No. | Objective                     | Score Allocated | Justification for the Score |
+|------------|------------------------------|-----------------|-----------------------------|
+| 1 | Safety | datum | Baseline because manual needle operation involves direct human interaction and moderate risk is present. |
+| 1 | Ease of use | datum | Baseline as operation requires continuous manual effort like feeding flowers and pulling garland. |
+| 1 | Productivity (output rate) | datum | Baseline since garland production rate depends fully on operator speed and is comparatively low. |
+| 1 | Cost | datum | Baseline because this concept uses minimum components like manual lever, wooden frame and simple spool system. |
+| 1 | Weight | datum | Baseline as wooden and simple structure gives moderate machine weight without additional mechanisms. |
+| 1 | Use of standard parts | datum | Baseline since only few common components like thread spool and blade are used. |
+| 1 | Power consumption | datum | Baseline because machine does not require electrical power and works manually. |
+| 1 | Durability | datum | Baseline as simple construction reduces chances of mechanical failure but depends on operator handling. |
+
+| 2 | Safety | + | Motor-driven needle reduces direct hand contact and injury risk. |
+| 2 | Ease of use | + | Hopper feeding and powered stitching reduce operator effort. |
+| 2 | Productivity (output rate) | + | Continuous motor motion increases garland making speed. |
+| 2 | Cost | - | Addition of motor and power adaptor increases overall cost. |
+| 2 | Weight | + | Full 3D printed frame makes the machine lighter and portable. |
+| 2 | Use of standard parts | + | DC motor, blade cutter and adaptor are easily available standard components. |
+| 2 | Power consumption | - | Machine requires electrical energy unlike manual datum. |
+| 2 | Durability | + | Controlled mechanical motion reduces sudden manual load variations. |
+
+| 3 | Safety | + | Roller drive reduces manual pulling and improves operational safety. |
+| 3 | Ease of use | + | Automatic feeding and powered movement reduce user intervention. |
+| 3 | Productivity (output rate) | + | Rotary needle and motorized cutter enable faster continuous operation. |
+| 3 | Cost | - | Additional mechanisms like battery, rollers and cutter increase cost. |
+| 3 | Weight | - | Extra subsystems increase overall structural mass. |
+| 3 | Use of standard parts | + | Bearings, rollers and motors are standard industrial components. |
+| 3 | Power consumption | - | Battery charging and motor usage increase energy demand. |
+| 3 | Durability | + | Smooth rotary mechanisms reduce impact loads and wear. |
+
+| 4 | Safety | - | Heated cutter and conveyor introduce higher risk due to moving and hot parts. |
+| 4 | Ease of use | + | Fully automatic feeding and movement simplify operation. |
+| 4 | Productivity (output rate) | + | Continuous vibratory feeding and conveyor improve output rate. |
+| 4 | Cost | - | Multiple automation components increase manufacturing cost. |
+| 4 | Weight | - | Belt conveyor and indexing system add to machine weight. |
+| 4 | Use of standard parts | + | SMPS, belts and motors are widely available standard parts. |
+| 4 | Power consumption | - | Continuous automated operation requires higher electrical power. |
+| 4 | Durability | + | Steady automated working reduces misuse and improves consistency. |
 
 ## 5.2 Selected Design
 
