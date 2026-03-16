@@ -31,7 +31,6 @@
 | 1 | Use of standard parts | datum | Only few common parts like spool and blade are used. |
 | 1 | Power consumption | datum | Works manually and does not require electrical power. |
 | 1 | Durability | datum | Simple construction reduces mechanical failure chances. |
-
 | 2 | Safety | + | Motor-driven needle reduces direct hand contact and injury risk. |
 | 2 | Ease of use | + | Hopper feeding and powered stitching reduce operator effort. |
 | 2 | Productivity | + | Continuous motor motion increases garland making speed. |
@@ -40,7 +39,6 @@
 | 2 | Use of standard parts | + | Motor, adaptor and cutter are easily available. |
 | 2 | Power consumption | - | Requires electrical energy unlike manual datum. |
 | 2 | Durability | + | Controlled motion reduces sudden load variations. |
-
 | 3 | Safety | + | Roller drive reduces manual pulling effort and improves safety. |
 | 3 | Ease of use | + | Automatic feeding reduces user intervention. |
 | 3 | Productivity | + | Rotary needle and motorized cutter improve output rate. |
@@ -49,7 +47,6 @@
 | 3 | Use of standard parts | + | Bearings, rollers and motors are standard components. |
 | 3 | Power consumption | - | Battery charging and motors increase energy demand. |
 | 3 | Durability | + | Smooth rotary motion reduces wear and impact loads. |
-
 | 4 | Safety | - | Heated cutter and conveyor introduce higher operational risk. |
 | 4 | Ease of use | + | Fully automatic feeding simplifies operation. |
 | 4 | Productivity | + | Conveyor and vibratory feeding increase output rate. |
