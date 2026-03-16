@@ -35,9 +35,12 @@
 
 ## DESIGN 2:
 <img width="154" height="207" alt="Screenshot 2026-03-17 002049" src="https://github.com/user-attachments/assets/daa77a0c-8d94-4f38-b801-28a305071cda" />
+![WhatsApp Image 2026-03-17 at 1 30 33 AM](https://github.com/user-attachments/assets/945a2b86-c566-432b-8170-8f2d95837dd4)
 
-## DESIGN 3:
+DESIGN 3:
 <img width="156" height="210" alt="Screenshot 2026-03-17 002104" src="https://github.com/user-attachments/assets/d993a127-2904-4ced-9bd2-3ba061f0064f" />
+![WhatsApp Image 2026-03-17 at 1 30 33 AM](https://github.com/user-attachments/assets/c946a1d9-707b-4812-a2c5-b66c0de24e23)
 
 ## DESIGN 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
+![WhatsApp Image 2026-03-17 at 1 30 33 AM](https://github.com/user-attachments/assets/769a1d26-4730-40bd-a1b6-ff3da818e6c7)
