@@ -30,14 +30,13 @@ Source: https://www.quickcompany.in/patents/component-tying-machine-and-flower-g
 | Serial No | Component | Description | Link |
 |-----------|-----------|-------------|------|
 | 1 | Hopper Feeding System | Supplies flowers into the machine in a controlled and continuous flow. |https://sautec.co/produits/feeding-hopper/#:~:text=The%20feeding%20hopper%20is%20an%20industrial%20solution,introduce%20materials%20into%20an%20industrial%20transformation%20process.|
-| 2 | Soft Grip Holder | Gently holds flowers in position without damaging petals. | 00000 |
-| 3 | DC Geared Motor | Provides rotational motion required for threading mechanism. |https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwie1LCr_KSTAxU-bA8CHQr6KfoYACICCAEQBxoCdGI&co=1&ase=2&gclid=CjwKCAjw1N7NBhAoEiwAcPchp-DZLw_PZSpF6LCpSuHGOAeg4zfgkHIn3CmLSUqG7xBugocOEP1ovBoCNfIQAvD_BwE&cid=CAASuwHkaCxRd0UO0A1jTkylMGwD2NGb6NVI2C-V9SmXbxGo_v8O4dlqx2CipNlSwj8PPDidUKB0yQBss_rkzBSrVV18l_5vxE0sIjUgM2bcPRTc6NkpmE831dS9AIxXM1Nc6nlLP8XeQySkPpVobaHCGxqaRu3GQGRynZuXCZrkMmrIO3zX8YrZYZ3poWRbFDVpdswr4HwhGZcDMvedPRXgEQLKsnK1p2SoVImy2o22cIfl6IOrEnc9QyG2FU4M&cce=2&category=acrcp_v1_32&sig=AOD64_3QMNBd2AcBXzCJvK0DPJrlE8tN8w&q&nis=4&adurl=https://www.tamagawa-seiki.com/?gad_source%3D1%26gad_campaignid%3D15229011029%26gbraid%3D0AAAAADmlXFL6p54Lqt5eY3BCNsdJhFMOD%26gclid%3DCjwKCAjw1N7NBhAoEiwAcPchp-DZLw_PZSpF6LCpSuHGOAeg4zfgkHIn3CmLSUqG7xBugocOEP1ovBoCNfIQAvD_BwE&ved=2ahUKEwihoqur_KSTAxVZafUHHRIrDsQQ0Qx6BAgZEAQ|
-| 4 | Motor Driven Needle | Enables fast and uniform stitching of flowers. | https://www.alibaba.com/product-insights/needle-valve-motor.html#:~:text=Direct%2DActing%20Needle%20Valve%20Motor,enabling%20immediate%20and%20precise%20adjustments. |
-| 5 | Thread Spool with Tension Control | Maintains proper thread tightness for strong garland formation. | https://www.techbriefs.com/component/content/article/23663-npo-49387 |
-| 6 | Garland Movement Guide | Supports smooth forward movement of the formed garland. | https://www.scribd.com/document/487840326/Intelligent-garland |
-| 7 | Blade Cutter | Cuts the garland after reaching the required length. | https://www.sciencedirect.com/topics/engineering/cutter-blade|
-| 8 | AC Adapter Power Supply | Supplies electrical power to machine components. | https://en.wikipedia.org/wiki/AC_adapter |
-| 9 | 3D Printed Frame | Provides lightweight structural support and alignment. | https://builtin.com/3d-printing |
+| 2 | DC Geared Motor | Provides rotational motion required for threading mechanism. |https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwie1LCr_KSTAxU-bA8CHQr6KfoYACICCAEQBxoCdGI&co=1&ase=2&gclid=CjwKCAjw1N7NBhAoEiwAcPchp-DZLw_PZSpF6LCpSuHGOAeg4zfgkHIn3CmLSUqG7xBugocOEP1ovBoCNfIQAvD_BwE&cid=CAASuwHkaCxRd0UO0A1jTkylMGwD2NGb6NVI2C-V9SmXbxGo_v8O4dlqx2CipNlSwj8PPDidUKB0yQBss_rkzBSrVV18l_5vxE0sIjUgM2bcPRTc6NkpmE831dS9AIxXM1Nc6nlLP8XeQySkPpVobaHCGxqaRu3GQGRynZuXCZrkMmrIO3zX8YrZYZ3poWRbFDVpdswr4HwhGZcDMvedPRXgEQLKsnK1p2SoVImy2o22cIfl6IOrEnc9QyG2FU4M&cce=2&category=acrcp_v1_32&sig=AOD64_3QMNBd2AcBXzCJvK0DPJrlE8tN8w&q&nis=4&adurl=https://www.tamagawa-seiki.com/?gad_source%3D1%26gad_campaignid%3D15229011029%26gbraid%3D0AAAAADmlXFL6p54Lqt5eY3BCNsdJhFMOD%26gclid%3DCjwKCAjw1N7NBhAoEiwAcPchp-DZLw_PZSpF6LCpSuHGOAeg4zfgkHIn3CmLSUqG7xBugocOEP1ovBoCNfIQAvD_BwE&ved=2ahUKEwihoqur_KSTAxVZafUHHRIrDsQQ0Qx6BAgZEAQ|
+| 3 | Motor Driven Needle | Enables fast and uniform stitching of flowers. | https://www.alibaba.com/product-insights/needle-valve-motor.html#:~:text=Direct%2DActing%20Needle%20Valve%20Motor,enabling%20immediate%20and%20precise%20adjustments. |
+| 4 | Thread Spool with Tension Control | Maintains proper thread tightness for strong garland formation. | https://www.techbriefs.com/component/content/article/23663-npo-49387 |
+| 5 | Garland Movement Guide | Supports smooth forward movement of the formed garland. | https://www.scribd.com/document/487840326/Intelligent-garland |
+| 6 | Blade Cutter | Cuts the garland after reaching the required length. | https://www.sciencedirect.com/topics/engineering/cutter-blade|
+| 7 | AC Adapter Power Supply | Supplies electrical power to machine components. | https://en.wikipedia.org/wiki/AC_adapter |
+| 8 | 3D Printed Frame | Provides lightweight structural support and alignment. | https://builtin.com/3d-printing |
 
 # Main components:
 
