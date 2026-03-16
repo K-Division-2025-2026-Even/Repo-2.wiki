@@ -20,7 +20,6 @@
 
 ## 5.1 Justifications for Scores Given
 
-
 | Design No. | Objective                     | Score Allocated | Justification for the Score |
 |------------|------------------------------|-----------------|-----------------------------|
 | 1 | Safety | datum | Baseline because manual needle operation involves direct human interaction and moderate risk is present. |
