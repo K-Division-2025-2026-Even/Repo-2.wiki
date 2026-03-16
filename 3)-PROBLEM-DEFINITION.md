@@ -28,6 +28,7 @@ garland making machine
 
 
 ## 3.2 BASIC SURVEY AND REQUIREMENTS 
+The basic survey helped identify the problems of manual garland making and the needs of users. Based on these observations, the garland making machine should be simple, portable, affordable, and capable of producing garlands quickly while maintaining uniform quality.
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 ### PROBLEM DEFINITION VERSION 1.1
 ## 3.4 IDENTIFY CONSTRAINTS
