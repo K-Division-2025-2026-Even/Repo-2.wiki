@@ -17,6 +17,7 @@
 <img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
 
 ## 4.3 MORPHOLOGICAL CHART
+![WhatsApp Image 2026-03-16 at 9 19 07 PM](https://github.com/user-attachments/assets/81515441-85d4-494b-b2bb-93618684012c)
 
 ## 4.4 GENERATED CONCEPTS 
 
