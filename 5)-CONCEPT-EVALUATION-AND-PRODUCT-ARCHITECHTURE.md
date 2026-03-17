@@ -61,7 +61,7 @@
 
 ## 5.3 Product Architecture
 
-## 5.4 Function Clustering
+## 5.4 Function clustering
 <img width="437" height="534" alt="Screenshot 2026-03-17 000614" src="https://github.com/user-attachments/assets/6ba79df2-09fe-49f1-a50a-54a4be71a159" />
 
 ## 5.5 Subsystem List
