@@ -1,5 +1,6 @@
 # NEED STATEMENT
-GARLAND MAKING MACHINE 
+GARLAND MAKING MACHINE: 
+ 
 A popular garland and flower seller in hubballi needs a garland or bouquet making machine as he is facing problem due to increase in demand during season 
 ## 3.1 QUESTION AND ANSWER
 | Questions | Answers | Objective | Function | Constraint |
