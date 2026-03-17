@@ -46,7 +46,93 @@
 
 ## DESIGN 1: 
 <img width="737" height="573" alt="Screenshot 2026-03-17 015224" src="https://github.com/user-attachments/assets/3557bf7b-4fdf-4101-abb6-33ac625bdd0a" />
+1. 🌸 Manual Feeding (Open Tray)
 
+Flowers are placed in an open tray positioned near the working area.
+
+The operator picks flowers one by one and aligns them properly (usually by stem or base).
+
+The tray ensures easy access and smooth workflow without interruptions.
+
+2. 🔒 Clamp Holder
+
+The clamp holder secures the flower in position before stitching.
+
+It prevents movement during needle insertion.
+
+Typically spring-loaded or screw-tightened for quick operation.
+
+3. 🧵 Thread Spool
+
+A thread spool is mounted on a rotating holder.
+
+It supplies thread continuously as garland length increases.
+
+The spool rotates freely to avoid tangling or tension issues.
+
+4. 🪡 Needle Lever (Hand Operated)
+
+A needle attached to a lever mechanism is the core stitching component.
+
+When the operator presses/pulls the lever:
+
+The needle moves forward through the flower.
+
+Thread passes through, creating a stitch.
+
+When released:
+
+The needle retracts, ready for the next cycle.
+
+👉 This works like a simplified sewing machine motion but is fully manual.
+
+5. 🔄 Hand Crank Mechanism
+
+The hand crank converts rotary motion into linear or oscillating motion.
+
+It may:
+
+Drive the needle up and down automatically (in some designs), OR
+
+Assist in pulling thread and advancing the mechanism.
+
+Provides smoother and faster operation than only lever-based systems.
+
+6. ↔️ Manual Pull System
+
+After each stitch, the operator pulls the thread manually to:
+
+Tighten the stitch
+
+Adjust spacing between flowers
+
+This controls the density and appearance of the garland.
+
+7. ✂️ Scissor Cutter
+
+A built-in scissor cutter is used to:
+
+Cut thread after completing a garland
+
+Trim excess thread during operation
+
+Usually fixed near the output side for quick access.
+
+8. 🪵 Structure (Wood + 3D Printed Joints)
+
+The machine frame is made of:
+
+Wood → provides stability and low cost
+
+3D printed joints → allow custom shapes, flexibility, and easy replacement
+
+Joints connect:
+
+Lever arms
+
+Needle holders
+
+Clamp mechanisms
 ## DESIGN 2: 
 <img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
 
