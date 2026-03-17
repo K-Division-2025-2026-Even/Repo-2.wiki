@@ -49,7 +49,9 @@
 
 ## DESIGN 2: 
 <img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
+
 ## DESIGN 3: 
 <img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
+
 ## DESIGN 4: 
 <img width="1252" height="642" alt="Screenshot 2026-03-17 014852" src="https://github.com/user-attachments/assets/f376945c-8e4b-46b7-9b3f-9fca81fa04bb" />
