@@ -54,7 +54,51 @@
 
 ## DESIGN 3: 
 <img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
+✅ Working Principle of concept 3 (fully automatic) The garland making machine works on the principle of controlled automatic feeding, positioning, stitching, conveying and cutting of flowers using synchronized electromechanical subsystems.
+Flowers are supplied through a vibratory feeding system which ensures continuous and uniform flow. A rotating holder positions each flower accurately in the stitching zone. A motor-driven rotary needle mechanism passes thread through the flowers supplied from the bobbin system. The stitched garland is then moved forward using a roller drive mechanism. After reaching the required length, a motorized cutter separates the garland. A rechargeable low-voltage battery supplies electrical power to all subsystems. Finished garlands are collected in a sliding drawer for easy removal.
 
+1️⃣ Flower Feeding (Vibratory Feeder) Small DC vibration motor creates oscillations. Flowers move gradually towards outlet. Ensures continuous supply without manual pushing.
+
+👉 Components used: 12V vibration motor Feeder tray (3D printed) Rubber damping pads
+
+2️⃣ Flower Positioning (Rotating Holder) Circular disc rotates step-by-step. Each slot holds one flower. Aligns flower with needle path.
+
+👉 Components:
+
+Low RPM DC geared motor Shaft + bearings Indexing disc (3D printed)
+
+3️⃣ Thread Supply (Bobbin System) Thread wound on bobbin spool. Tension guide maintains uniform stitching.
+
+👉 Components: Plastic bobbin Thread guide rods Spring tensioner
+
+4️⃣ Stitching (Rotary Needle Mechanism) Motor rotates crank linkage. Needle moves up-down / rotary motion. Thread passes through flower center.
+
+👉 Components: 6V or 12V DC motor Needle holder Crank cam Linear guide
+
+5️⃣ Garland Movement (Roller Drive) Two rubber rollers rotate. Pull stitched garland forward. 👉 Components: Rubber rollers Mini DC motor Spur gears
+
+6️⃣ Cutting Mechanism (Motorized Cutter) After preset length → cutter activates. Cuts thread cleanly.
+
+👉 Components: Micro DC motor / servo Blade Limit switch
+
+7️⃣ Power Supply System Rechargeable battery supplies DC power.
+
+Suggestions:
+
+12V Li-ion battery pack Or 5V power bank + boost converter Switch + fuse
+
+8️⃣ Collection System (Sliding Drawer) Finished garlands fall into tray. Easy removal.
+
+👉 Components: Drawer rails Plastic tray
+
+extra features we can add:
+
+Length Sensor or just length scale to easily identify the length of garland
+Emergency Stop Button
+Transparent Safety Guard (acrylic)
+LED Indicator for Power ON and Cut Complete
+Thread Break Sensor to stop machine automatically
+Garland Counter Display (Digital)
 ## DESIGN 4: 
 <img width="1252" height="642" alt="Screenshot 2026-03-17 014852" src="https://github.com/user-attachments/assets/f376945c-8e4b-46b7-9b3f-9fca81fa04bb" />
 
