@@ -22,7 +22,8 @@
 | 17 | Give smooth continuous output without jamming | Roller / conveyor mechanism should ensure smooth transport |
 | 18 | Allow easy collection of finished garland | Output path design should enable proper garland collection |
 # 4.2 FUNCTION TREE
-<img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
+<img width="1187" height="695" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/4da34418-36d7-483c-ae0e-7fbb4f601102" />
+
 
 ## 4.3 MORPHOLOGICAL CHART
 ![WhatsApp Image 2026-03-16 at 9 19 07 PM](https://github.com/user-attachments/assets/81515441-85d4-494b-b2bb-93618684012c)
