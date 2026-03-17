@@ -22,7 +22,7 @@
 | 17 | Give smooth continuous output without jamming | Roller / conveyor mechanism should ensure smooth transport |
 | 18 | Allow easy collection of finished garland | Output path design should enable proper garland collection |
 # 4.2 FUNCTION TREE
-<img width="1920" height="1080" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/a0bd6bd8-b8f0-48f2-a732-4aee9865f85b" />
+<img width="1226" height="686" alt="Screenshot 2026-03-13 125736" src="https://github.com/user-attachments/assets/7f46b840-6fd2-44cc-abb0-fe786d747b0d" />
 
 ## 4.3 MORPHOLOGICAL CHART
 ![WhatsApp Image 2026-03-16 at 9 19 07 PM](https://github.com/user-attachments/assets/81515441-85d4-494b-b2bb-93618684012c)
@@ -44,190 +44,69 @@
 ## concept 4:
 <img width="168" height="207" alt="Screenshot 2026-03-17 002112" src="https://github.com/user-attachments/assets/8fd2cec1-0e20-4d1f-909b-dd9bed111c7f" />
 
+
 ## DESIGN 1: 
 <img width="737" height="573" alt="Screenshot 2026-03-17 015224" src="https://github.com/user-attachments/assets/3557bf7b-4fdf-4101-abb6-33ac625bdd0a" />
 
-1. 🌸 Manual Feeding (Open Tray)
-
-Flowers are placed in an open tray positioned near the working area.
-
-The operator picks flowers one by one and aligns them properly (usually by stem or base).
-
-The tray ensures easy access and smooth workflow without interruptions.
-
-2. 🔒 Clamp Holder
-
-The clamp holder secures the flower in position before stitching.
-
-It prevents movement during needle insertion.
-
-Typically spring-loaded or screw-tightened for quick operation.
-
-3. 🧵 Thread Spool
-
-A thread spool is mounted on a rotating holder.
-
-It supplies thread continuously as garland length increases.
-
-The spool rotates freely to avoid tangling or tension issues.
-
-4. 🪡 Needle Lever (Hand Operated)
-
-A needle attached to a lever mechanism is the core stitching component.
-
-When the operator presses/pulls the lever:
-
-The needle moves forward through the flower.
-
-Thread passes through, creating a stitch.
-
-When released:
-
-The needle retracts, ready for the next cycle.
-
-👉 This works like a simplified sewing machine motion but is fully manual.
-
-5. 🔄 Hand Crank Mechanism
-
-The hand crank converts rotary motion into linear or oscillating motion.
-
-It may:
-
-Drive the needle up and down automatically (in some designs), OR
-
-Assist in pulling thread and advancing the mechanism.
-
-Provides smoother and faster operation than only lever-based systems.
-
-6. ↔️ Manual Pull System
-
-After each stitch, the operator pulls the thread manually to:
-
-Tighten the stitch
-
-Adjust spacing between flowers
-
-This controls the density and appearance of the garland.
-
-7. ✂️ Scissor Cutter
-
-A built-in scissor cutter is used to:
-
-Cut thread after completing a garland
-
-Trim excess thread during operation
-
-Usually fixed near the output side for quick access.
-
-8. 🪵 Structure (Wood + 3D Printed Joints)
-
-The machine frame is made of:
-
-Wood → provides stability and low cost
-
-3D printed joints → allow custom shapes, flexibility, and easy replacement
-
-Joints connect:
-
-Lever arms
-
-Needle holders
-
-Clamp mechanisms
 ## DESIGN 2: 
 <img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
 
 ## DESIGN 3: 
 <img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
-✅ Working Principle of concept 3 (fully automatic)
-The garland making machine works on the principle of controlled automatic feeding, positioning, stitching, conveying and cutting of flowers using synchronized electromechanical subsystems.
-
-Flowers are supplied through a vibratory feeding system which ensures continuous and uniform flow. A rotating holder positions each flower accurately in the stitching zone. A motor-driven rotary needle mechanism passes thread through the flowers supplied from the bobbin system. The stitched garland is then moved forward using a roller drive mechanism. After reaching the required length, a motorized cutter separates the garland. A rechargeable low-voltage battery supplies electrical power to all subsystems. Finished garlands are collected in a sliding drawer for easy removal.
-
-
-
-1️⃣ Flower Feeding (Vibratory Feeder)
-Small DC vibration motor creates oscillations.
-Flowers move gradually towards outlet.
-Ensures continuous supply without manual pushing.
-
-👉 Components used:
-12V vibration motor
-Feeder tray (3D printed)
-Rubber damping pads
-
-2️⃣ Flower Positioning (Rotating Holder)
-Circular disc rotates step-by-step.
-Each slot holds one flower.
-Aligns flower with needle path.
-
-👉 Components:
-
-Low RPM DC geared motor
-Shaft + bearings
-Indexing disc (3D printed)
-
-3️⃣ Thread Supply (Bobbin System)
-Thread wound on bobbin spool.
-Tension guide maintains uniform stitching.
-
-👉 Components:
-Plastic bobbin
-Thread guide rods
-Spring tensioner
-
-4️⃣ Stitching (Rotary Needle Mechanism)
-Motor rotates crank linkage.
-Needle moves up-down / rotary motion.
-Thread passes through flower center.
-
-👉 Components:
-6V or 12V DC motor
-Needle holder
-Crank cam
-Linear guide
-
-5️⃣ Garland Movement (Roller Drive)
-Two rubber rollers rotate.
-Pull stitched garland forward.
-👉 Components:
-Rubber rollers
-Mini DC motor
-Spur gears
-
-6️⃣ Cutting Mechanism (Motorized Cutter)
-After preset length → cutter activates.
-Cuts thread cleanly.
-
-👉 Components:
-Micro DC motor / servo
-Blade
-Limit switch
-
-7️⃣ Power Supply System
-Rechargeable battery supplies DC power.
-
- Suggestions:
-
-12V Li-ion battery pack
-Or 5V power bank + boost converter
-Switch + fuse
-
-8️⃣ Collection System (Sliding Drawer)
-Finished garlands fall into tray.
-Easy removal.
-
-👉 Components:
-Drawer rails
-Plastic tray
-
-extra features we can add:
-1) Length Sensor or just length scale to easily identify the length of garland 
-2) Emergency Stop Button
-3) Transparent Safety Guard (acrylic)
-4) LED Indicator for Power ON and Cut Complete 
-5) Thread Break Sensor to stop machine automatically
-6) Garland Counter Display (Digital)
 
 ## DESIGN 4: 
 <img width="1252" height="642" alt="Screenshot 2026-03-17 014852" src="https://github.com/user-attachments/assets/f376945c-8e4b-46b7-9b3f-9fca81fa04bb" />
+
+🔹 Mechanisms (Technical Explanation)
+1. Vibratory Feeding Mechanism
+ Uses vibration (oscillatory motion) to move and align flowers in a controlled flow.
+ Works on electromagnetic or motor-induced vibration.
+2. Rotary Indexing Disc Mechanism
+ A rotating disc with slots that moves flowers step-by-step (indexing motion).
+ Ensures precise positioning for stitching.
+3. Dual Spool Tension Mechanism
+ Two thread spools maintain uniform tension using friction control.
+ Prevents thread loosening or breakage.
+4. Motor-Driven Needle Mechanism
+ Converts rotary motion of motor into reciprocating motion of needle using crank-slider mechanism.
+ Performs continuous stitching.
+5. DC SMPS Power Mechanism
+ Converts AC supply into regulated DC voltage.
+Ensures stable operation of motor and system.
+6. Belt Conveyor Mechanism
+ Uses a continuous moving belt driven by pulleys.
+ Transports stitched garland forward automatically.
+7. Heated Cutting Mechanism
+ Uses electrically heated blade to cut and seal thread ends.
+ Prevents fraying.
+8. Rotary Magazine Mechanism
+ Circular storage system that feeds flowers sequentially.
+ Works with synchronized rotational motion.
+9. Structural Frame (3D Printed)
+ Provides mechanical support and alignment of all components.
+ Designed for lightweight and modular assembly.
+
+🔹 Design Improvements
+ Use adjustable vibratory speed to handle different flower sizes
+ Improve rotary indexing accuracy for perfect alignment
+ Add protective cover for safety
+
+🔹 Performance Improvements
+ Use speed control motor for better stitching control
+ Maintain proper thread tension system to avoid breakage
+ Optimize belt conveyor speed for smooth output
+
+🔹 Automation Suggestions
+ Add sensors to detect flower position
+ Use microcontroller (Arduino) for automation control
+ Implement automatic start/stop system
+
+🔹 Safety Suggestions
+ Cover heated cutter to prevent burns
+ Add emergency stop switch
+ Provide proper insulation for wires
+
+🔹 Cost & Build Suggestions
+ Use 3D printed parts to reduce cost
+ Select low-power motors for efficiency
+ Keep design modular for easy
