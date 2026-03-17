@@ -46,6 +46,7 @@
 
 ## DESIGN 1: 
 <img width="737" height="573" alt="Screenshot 2026-03-17 015224" src="https://github.com/user-attachments/assets/3557bf7b-4fdf-4101-abb6-33ac625bdd0a" />
+
 1. 🌸 Manual Feeding (Open Tray)
 
 Flowers are placed in an open tray positioned near the working area.
