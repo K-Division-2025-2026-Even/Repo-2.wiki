@@ -139,6 +139,50 @@ Clamp mechanisms
 
 ## DESIGN 2: 
 <img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
+⚙️ Detailed Working Mechanism
+1. Material Feeding System
+Flowers are loaded into the hopper feeding unit.
+Due to gravity flow, flowers move downward into the funnel hopper.
+The funnel ensures controlled, single-direction flow to avoid clogging and overlapping.
+2. Positioning & Holding Mechanism
+Flowers enter the soft grip holder, which uses flexible supports (rubber/silicone).
+This mechanism performs:
+Alignment of flowers
+Damage prevention
+Temporary fixation during stitching
+It acts like a fixture in manufacturing systems.
+3. Thread Supply Mechanism
+The thread spool is mounted on a rotating shaft.
+Thread is supplied with controlled tension:
+Prevents thread breakage
+Ensures uniform stitching
+May include a tension regulator (spring/friction based).
+4. Stitching Mechanism (Core System)
+The motor-driven needle is powered using an AC adaptor.
+Motor converts:
+Electrical energy → Rotational motion → Reciprocating motion
+Using a crank-slider mechanism, the rotary motion of motor is converted into:
+Up and down motion of needle
+The needle:
+Pierces flowers sequentially
+Interlocks thread to form a continuous garland
+5. Feed & Advancement Mechanism
+After each stitch, flowers are moved forward by:
+Manual pull assist or
+Assisted feed system
+This ensures:
+Proper spacing
+Continuous production
+6. Cutting Mechanism
+A blade cutter is placed at the output end.
+Once required length is achieved:
+Thread is cut manually or semi-automatically
+Acts like a shearing mechanism.
+7. Structural System
+Entire setup is mounted on a full 3D printed frame:
+Provides rigidity and alignment
+Reduces vibration
+Ensures compact design
 
 ## DESIGN 3: 
 <img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
