@@ -3,6 +3,8 @@
 
 | team-2 | Functions from User Perspective | Functions from Designer Perspective |
 |-----------|--------------------------------|------------------------------------|
+| S.No | Functions from User Perspective | Functions from Designer Perspective |
+|------|--------------------------------|------------------------------------|
 | 1 | Make garlands automatically with minimum effort | Machine frame should support all components properly |
 | 2 | Produce around 10–15 garlands per hour | Motor should provide required motion to stitching mechanism |
 | 3 | Maintain uniform spacing between flowers | Guide channels should maintain alignment of flowers and thread |
@@ -21,6 +23,9 @@
 | 16 | Produce properly stitched strong garlands | Knotting / fastening mechanism should secure flowers |
 | 17 | Give smooth continuous output without jamming | Roller / conveyor mechanism should ensure smooth transport |
 | 18 | Allow easy collection of finished garland | Output path design should enable proper garland collection |
+| 19 | Allow adjustment of garland thickness (dense or loose) | Adjustable spacing mechanism should control flower density |
+| 20 | Provide low noise operation | Motor and moving parts should be designed for minimal vibration and noise |
+
 # 4.2 FUNCTION TREE
 <img width="1187" height="695" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/4da34418-36d7-483c-ae0e-7fbb4f601102" />
 
