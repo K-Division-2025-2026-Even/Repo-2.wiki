@@ -199,7 +199,8 @@ Reduces vibration
 Ensures compact design
 
 ## DESIGN 3: 
-<img width="1292" height="641" alt="Screenshot 2026-03-17 014912" src="https://github.com/user-attachments/assets/30bc1d73-805d-41ed-84e1-525e6c8825ce" />
+<img width="1543" height="868" alt="Screenshot 2026-03-24 114618" src="https://github.com/user-attachments/assets/3fb0c54c-7409-4e65-bed3-504f93060cf0" />
+
 ✅ Working Principle of concept 3 (fully automatic) The garland making machine works on the principle of controlled automatic feeding, positioning, stitching, conveying and cutting of flowers using synchronized electromechanical subsystems.
 Flowers are supplied through a vibratory feeding system which ensures continuous and uniform flow. A rotating holder positions each flower accurately in the stitching zone. A motor-driven rotary needle mechanism passes thread through the flowers supplied from the bobbin system. The stitched garland is then moved forward using a roller drive mechanism. After reaching the required length, a motorized cutter separates the garland. A rechargeable low-voltage battery supplies electrical power to all subsystems. Finished garlands are collected in a sliding drawer for easy removal.
 
