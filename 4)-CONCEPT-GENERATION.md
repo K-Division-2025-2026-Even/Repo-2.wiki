@@ -52,7 +52,8 @@
 
 
 ## DESIGN 1: 
-<img width="737" height="573" alt="Screenshot 2026-03-17 015224" src="https://github.com/user-attachments/assets/3557bf7b-4fdf-4101-abb6-33ac625bdd0a" />
+<img width="1318" height="939" alt="Screenshot 2026-03-24 091958" src="https://github.com/user-attachments/assets/f77275b5-1c22-417e-8aa8-3ac8c7463790" />
+
 
 1. 🌸 Manual Feeding (Open Tray)
 
@@ -244,7 +245,7 @@ LED Indicator for Power ON and Cut Complete
 Thread Break Sensor to stop machine automatically
 Garland Counter Display (Digital)
 ## DESIGN 4: 
-<img width="1252" height="642" alt="Screenshot 2026-03-17 014852" src="https://github.com/user-attachments/assets/f376945c-8e4b-46b7-9b3f-9fca81fa04bb" />
+<img width="1223" height="952" alt="Screenshot 2026-03-24 092044" src="https://github.com/user-attachments/assets/755e3e68-5ed3-4bd4-b262-1e3d8a8010d7" />
 
 🔹 Mechanisms (Technical Explanation)
 1. Vibratory Feeding Mechanism
