@@ -144,7 +144,7 @@ Needle holders
 Clamp mechanisms
 
 ## DESIGN 2: 
-<img width="993" height="534" alt="Screenshot 2026-03-24 114633" src="https://github.com/user-attachments/assets/e3283b9a-cd8b-47ae-b91d-00f1bbad031e" />
+<img width="885" height="401" alt="Screenshot 2026-03-24 115253" src="https://github.com/user-attachments/assets/ab72c026-5b10-4e6a-88f7-c3c242dfecc1" />
 
 ⚙️ Detailed Working Mechanism
 
