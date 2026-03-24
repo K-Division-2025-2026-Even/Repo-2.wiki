@@ -82,57 +82,14 @@
 ## 5.6 Interaction Between Subsystems
 
 ### 5.6.1
-| Subsystem 1 | Subsystem 2 | Subsystem 5 |
-| :--- | :--- | :--- |
-| **Spatial** | Feeder outlet aligned with holding clamp position | Feeding zone located before transport rollers |
-| **Data** | Operator adjusts feed rate based on holding capacity | Feeding stops when transport is paused |
-| **Material** | Flowers transferred from feeder to holder | Loose flowers enter garland path |
-
-### 5.6.2
-| Subsystem 2 | Subsystem 4 | Subsystem 8 |
-| :--- | :--- | :--- |
-| **Spatial** | Holder fixes flower at stitching point | Holder mounted rigidly on structure |
-| **Data** | Stitch cycle starts after proper positioning | Alignment maintained through structural design |
-| **Material** | Flower is penetrated by needle & thread | Mechanical load transferred to frame |
-
-### 5.6.3
-| Subsystem 3 | Subsystem 4 | Subsystem 9 |
-| :--- | :--- | :--- |
-| **Spatial** | Spool placed near needle path | Motor rotation influences spool unwinding |
-| **Data** | Thread tension adjusted during stitching | Speed variation changes thread consumption |
-| **Material** | Thread supplied continuously for garland | Energy converted into thread motion |
-
-### 5.6.4
-| Subsystem 4 | Subsystem 5 | Subsystem 6 |
-| :--- | :--- | :--- |
-| **Spatial** | Needle zone before pulling rollers | Stitching defines cutting location |
-| **Data** | Pull starts after stitch completion | Stitch count decides cut timing |
-| **Material** | Stitched garland moves forward | Garland passed for separation |
-
-### 5.6.5
-| Subsystem 5 | Subsystem 6 | Subsystem 7 |
-| :--- | :--- | :--- |
-| **Spatial** | Roller path leads to blade | Transport outlet near collection tray |
-| **Data** | Movement stops during cutting | Operator monitors garland length |
-| **Material** | Garland positioned for cutting | Finished garland delivered |
-
-### 5.6.6
-| Subsystem 6 | Subsystem 7 | Subsystem 9 |
-| :--- | :--- | :--- |
-| **Spatial** | Cutter placed above tray | Power unit positioned near cutting mechanism for easy actuation. |
-| **Data** | Cutting action triggered manually / automatically | Power control signal determines cutter ON/OFF timing. |
-| **Material** | Garland segment falls into tray | Electrical / mechanical energy supplied to perform cutting action. |
-
-### 5.6.7
-| Subsystem 7 | Subsystem 8 | Subsystem 9 |
-| :--- | :--- | :--- |
-| **Spatial** | Tray fixed to machine base | Output tray located away from power components for safe collection. |
-| **Data** | Collection capacity monitored | Operator may switch off power after tray is filled. |
-| **Material** | Weight transferred to structure | No direct material transfer; only finished garland handling after powered operations. |
-
-### 5.6.8
-| Subsystem 8 | Subsystem 9 | Subsystem 9 (cont.) |
-| :--- | :--- | :--- |
-| **Spatial** | Motor mounted on frame | Frame provides mounting space and alignment support for power unit. |
-| **Data** | Vibrations controlled by structure | Structural rigidity helps maintain stable motor performance. |
-| **Material** | Load & force distribution | Motor weight and vibration loads are absorbed by the frame structure. |
+| Subsystem ↓ / → | SS1 Feeder | SS2 Holder | SS3 Spool | SS4 Needle | SS5 Rollers | SS6 Cutter | SS7 Tray | SS8 Frame | SS9 Power |
+|-----------------|-----------|------------|-----------|------------|-------------|------------|----------|-----------|-----------|
+| **SS1 Feeder** | — | Flowers transferred for positioning | No direct interaction | Feeding supports stitching flow | Feeding zone before transport | No direct interaction | No direct interaction | Mounted on frame | Feed rate depends on power |
+| **SS2 Holder** | Receives flowers from feeder | — | No direct interaction | Fixes flower at stitching point | Releases stitched flower to rollers | No direct interaction | No direct interaction | Rigidly mounted | Positioning depends on powered motion |
+| **SS3 Spool** | No direct interaction | No direct interaction | — | Supplies thread to needle | Thread consumption affected by pulling | No direct interaction | No direct interaction | Supported structurally | Motor rotation unwinds spool |
+| **SS4 Needle** | Works on flowers supplied | Receives positioned flower | Uses thread from spool | — | Stitch completion signals pulling | Stitch count defines cutting | No direct interaction | Mounted on frame | Driven by motor mechanism |
+| **SS5 Rollers** | Receives loose flowers flow | Receives stitched output | Affects thread tension | Pulls after stitch cycle | — | Moves garland for cutting | Sends finished garland | Mounted on frame | Powered rotation |
+| **SS6 Cutter** | No direct interaction | No direct interaction | No direct interaction | Cutting based on stitch data | Garland positioned by rollers | — | Drops garland to tray | Mounted structurally | Actuated using power |
+| **SS7 Tray** | No direct interaction | No direct interaction | No direct interaction | No direct interaction | Receives garland output | Collects cut garland | — | Fixed to base | Operator may stop power |
+| **SS8 Frame** | Supports feeder mounting | Supports holder alignment | Supports spool position | Supports needle mechanism | Supports roller path | Supports cutter mounting | Supports tray fixing | — | Holds motor & absorbs vibration |
+| **SS9 Power** | Controls feeding speed | Controls holding actuation | Drives spool motion | Drives stitching motion | Drives roller rotation | Drives cutter action | Power OFF after collection | Mounted on frame | — |
