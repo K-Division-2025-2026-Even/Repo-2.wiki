@@ -2,9 +2,6 @@
 ## Garland Making Machine – Establishing Functions
 
 | team-2 | Functions from User Perspective | Functions from Designer Perspective |
-|-----------|--------------------------------|------------------------------------|
-| S.No | Functions from User Perspective | Functions from Designer Perspective |
-|------|--------------------------------|------------------------------------|
 | 1 | Make garlands with less manual effort | Frame should support all working components |
 | 2 | Produce multiple garlands in limited time | Motor should drive stitching mechanism |
 | 3 | Maintain proper spacing between flowers | Guide channels should align flowers and thread |
