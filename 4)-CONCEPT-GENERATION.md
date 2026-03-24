@@ -144,7 +144,8 @@ Needle holders
 Clamp mechanisms
 
 ## DESIGN 2: 
-<img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/44637ad6-e606-40b0-9247-975e38b8d673" />
+<img width="993" height="534" alt="Screenshot 2026-03-24 114633" src="https://github.com/user-attachments/assets/e3283b9a-cd8b-47ae-b91d-00f1bbad031e" />
+
 ⚙️ Detailed Working Mechanism
 
 1. Material Feeding System
