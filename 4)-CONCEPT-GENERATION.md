@@ -31,53 +31,18 @@
 
 ### Garland Making Machine
 
-- **Flower Feeding**
-  - Manual Feeding
-  - Hopper Feeding
-  - Conveyor Feeding
-  - Vibratory Feeder
+- ## Garland Making Machine – Morphological Chart
 
-- **Flower Holding**
-  - Clamp Holder
-  - Soft Grip Holder
-  - Rotating Holder
-  - Vacuum Holder
-
-- **Thread Supply**
-  - Thread Spool
-  - Bobbin System
-  - Dual Spool
-  - Cartridge Holder
-
-- **Needle Movement**
-  - Motor Driven Needle
-  - Manual Needle
-  - Pneumatic Needle
-  - Rotary Needle
-
-- **Power Supply**
-  - AC Adaptor
-  - Recharge Battery
-  - DC SMPS Supply
-  - Hand-crank Assist
-
-- **Garland Movement**
-  - Roller Drive
-  - Manual Pull
-  - Belt Conveyor
-  - Chain Drive
-
-- **Cutting Garland**
-  - Scissor Cutter
-  - Blade Cutter
-  - Motorized Cutter
-  - Heated Cutter
-
-- **Flower Loading**
-  - Open Tray
-  - Funnel Hopper
-  - Sliding Drawer
-  - Rotary Magazine
+| Subfunction        | Means 1              | Means 2              | Means 3              | Means 4              |
+|--------------------|---------------------|---------------------|----------------------|----------------------|
+| Flower Feeding     | Manual Feeding      | Hopper Feeding      | Conveyor Feeding     | Vibratory Feeder     |
+| Flower Holding     | Clamp Holder        | Soft Grip Holder    | Rotating Holder      | Vacuum Holder        |
+| Thread Supply      | Thread Spool        | Bobbin System       | Dual Spool           | Cartridge Holder     |
+| Needle Movement    | Motor Driven Needle | Manual Needle       | Pneumatic Needle     | Rotary Needle        |
+| Power Supply       | AC Adaptor          | Recharge Battery    | DC SMPS Supply       | Hand-crank Assist    |
+| Garland Movement   | Roller Drive        | Manual Pull         | Belt Conveyor        | Chain Drive          |
+| Cutting Garland    | Scissor Cutter      | Blade Cutter        | Motorized Cutter     | Heated Cutter        |
+| Flower Loading     | Open Tray           | Funnel Hopper       | Sliding Drawer       | Rotary Magazine      |
 
 ## 4.3 MORPHOLOGICAL CHART
 ## Activity 3: Morphological Chart
