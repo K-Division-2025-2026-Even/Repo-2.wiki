@@ -31,7 +31,19 @@
 
 
 ## 4.3 MORPHOLOGICAL CHART
-<img width="1127" height="604" alt="image" src="https://github.com/user-attachments/assets/0390142d-bb6a-4e80-b807-fb7a687acf13" />
+## Activity 3: Morphological Chart
+
+| Serial No. | Subfunctions        | Means 1           | Means 2           | Means 3           | Means 4           |
+|------------|--------------------|------------------|------------------|------------------|------------------|
+| 1 | Flower feeding     | Manual feeding     | Hopper feeding     | Conveyor feeding   | Vibrating feeder  |
+| 2 | Flower holding     | Clamp holder       | Soft grip holder   | Rotating holder    | Vacuum holder     |
+| 3 | Thread supply      | Thread spool       | Bobbin system      | Dual spool         | Cartridge thread  |
+| 4 | Needle movement    | Manual needle      | Motor driven needle| Pneumatic needle   | Rotary needle     |
+| 5 | Power supply       | AC adaptor         | Recharge battery   | DC SMPS supply     | Hand-crank assist |
+| 6 | Garland movement   | Manual pull        | Roller drive       | Belt conveyor      | Chain drive       |
+| 7 | Cutting garland    | Scissor cutter     | Blade cutter       | Motorized cutter   | Heated cutter     |
+| 8 | Structure / Frame  | Wooden frame       | Aluminium frame    | Mild steel frame   | 3D printed frame  |
+| 9 | Flower loading     | Open tray          | Funnel hopper      | Sliding drawer     | Rotary magazine   |
 
 ## 4.4 GENERATED CONCEPTS 
 
