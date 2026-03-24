@@ -5,26 +5,26 @@
 |-----------|--------------------------------|------------------------------------|
 | S.No | Functions from User Perspective | Functions from Designer Perspective |
 |------|--------------------------------|------------------------------------|
-| 1 | Make garlands automatically with minimum effort | Machine frame should support all components properly |
-| 2 | Produce around 10–15 garlands per hour | Motor should provide required motion to stitching mechanism |
-| 3 | Maintain uniform spacing between flowers | Guide channels should maintain alignment of flowers and thread |
-| 4 | Support garland lengths between 1–2 meters | Garland movement system should pull stitched garland forward |
-| 5 | Handle different types of flowers like jasmine and marigold | Hopper or tray design should allow proper flower loading |
-| 6 | Reject or allow removal of damaged flowers | Flower holding system should keep flowers stable during stitching |
-| 7 | Be simple and easy to operate | Component mounting should allow easy assembly and removal |
-| 8 | Be lightweight and easy to move | Compact structural design should reduce overall machine size |
-| 9 | Work continuously for longer hours | Base structure should provide overall stability to the machine |
-| 10 | Run using normal electric power supply with optional battery | Power supply arrangement should connect motor and switches |
-| 11 | Be safe to use with protective covers and emergency stop | Protective cover design should prevent accidental contact |
-| 12 | Take less time (2–3 minutes) to make one garland | Needle mechanism should move up and down for stitching |
-| 13 | Be affordable within ₹3000–₹5000 budget | Modular component layout should simplify maintenance |
-| 14 | Occupy less space (compact size) | Flower feeding mechanism should guide flowers correctly |
-| 15 | Be easy to clean and maintain | Thread supply system should provide continuous flow |
-| 16 | Produce properly stitched strong garlands | Knotting / fastening mechanism should secure flowers |
-| 17 | Give smooth continuous output without jamming | Roller / conveyor mechanism should ensure smooth transport |
-| 18 | Allow easy collection of finished garland | Output path design should enable proper garland collection |
-| 19 | Allow adjustment of garland thickness (dense or loose) | Adjustable spacing mechanism should control flower density |
-| 20 | Provide low noise operation | Motor and moving parts should be designed for minimal vibration and noise |
+| 1 | Make garlands with less manual effort | Frame should support all working components |
+| 2 | Produce multiple garlands in limited time | Motor should drive stitching mechanism |
+| 3 | Maintain proper spacing between flowers | Guide channels should align flowers and thread |
+| 4 | Make garlands of required length | Garland movement system should pull output forward |
+| 5 | Handle different types of flowers | Feeding mechanism should allow smooth loading |
+| 6 | Remove or skip damaged flowers during making | Holding system should stabilize flowers |
+| 7 | Operate machine easily during use | Component layout should allow easy operation access |
+| 8 | Move machine from one place to another | Structural design should allow portability |
+| 9 | Run machine continuously during operation | Base should provide vibration-free support |
+| 10 | Use electric power or alternative supply | Power system should distribute energy to subsystems |
+| 11 | Avoid accidental contact with moving parts | Guard design should isolate hazardous zones |
+| 12 | Stitch flowers properly into garland | Needle mechanism should perform stitching motion |
+| 13 | Build machine using simple parts | Modular mounting should allow easy assembly |
+| 14 | Fit machine in limited working space | Compact arrangement of subsystems should be ensured |
+| 15 | Clean machine after operation | Component placement should allow maintenance access |
+| 16 | Produce strong and properly tied garlands | Thread control mechanism should maintain tension |
+| 17 | Get continuous garland output | Transport mechanism should avoid jamming |
+| 18 | Collect finished garland easily | Output path should guide garland to collection area |
+| 19 | Adjust garland density when required | Spacing adjustment mechanism should control feed rate |
+| 20 | Experience smooth machine running | Motion transmission should minimize vibration |
 
 # 4.2 FUNCTION TREE
 <img width="1187" height="695" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/4da34418-36d7-483c-ae0e-7fbb4f601102" />
