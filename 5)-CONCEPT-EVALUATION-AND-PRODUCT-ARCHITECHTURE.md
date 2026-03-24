@@ -57,7 +57,7 @@
 |   | Durability | + | Automated working improves consistency and life. |
 
 ## 5.2 Selected Design
-<img width="1282" height="629" alt="Screenshot 2026-03-17 014946" src="https://github.com/user-attachments/assets/8b580435-be39-4c9a-accf-404f358ba1df" />
+<img width="885" height="401" alt="Screenshot 2026-03-24 115253" src="https://github.com/user-attachments/assets/abf4ca0c-f7ed-4cbd-a5e4-5944d0851c4e" />
 
 ## 5.3 Product Architecture
 
