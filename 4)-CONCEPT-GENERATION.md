@@ -31,7 +31,7 @@
 
 
 ## 4.3 MORPHOLOGICAL CHART
-![WhatsApp Image 2026-03-16 at 9 19 07 PM](https://github.com/user-attachments/assets/81515441-85d4-494b-b2bb-93618684012c)
+<img width="1127" height="604" alt="image" src="https://github.com/user-attachments/assets/0390142d-bb6a-4e80-b807-fb7a687acf13" />
 
 ## 4.4 GENERATED CONCEPTS 
 
