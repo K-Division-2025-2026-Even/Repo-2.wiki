@@ -14,6 +14,9 @@
 <img width="1600" height="1400" alt="WhatsApp Image 2026-05-05 at 10 27 02 PM" src="https://github.com/user-attachments/assets/d52ed993-68a5-4ad8-ab94-6f4c04b2d3f0" />
 
 # 6.4 BILLS OF MATERIALS (BOM)
+
+<img width="1137" height="1481" alt="WhatsApp Image 2026-06-12 at 11 54 08 AM" src="https://github.com/user-attachments/assets/a10c8455-22d6-41b0-b6bc-c6a2f5e084bf" />
+
 # 6.5 MECHANICS AND RESOURCE SPECIFICATIONS
 
 1. Machine Working Principle (Mechanics)
