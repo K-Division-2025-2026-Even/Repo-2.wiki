@@ -9,4 +9,21 @@
 
 # 6.4 BILLS OF MATERIALS (BOM)
 # 6.5 MECHANICS AND RESOURCE SPECIFICATIONS
+
+1. Machine Working Principle (Mechanics)
+Input motion: Rotary motion from DC motor
+Conversion: Scotch yoke mechanism converts rotary motion into reciprocating linear motion
+Output: Needle movement for piercing and arranging flowers on thread
+Mechanism:
+Motor-1 (Needle/press mechanism)
+DC motor rotates a crank disc.
+Pin on crank moves inside the Scotch yoke slot.
+Yoke moves up and down.
+Needle performs vertical reciprocating motion.
+Needle picks/pushes flower through the thread.
+Motor-2 (Conveyor mechanism)
+DC motor rotates roller shaft.
+Rollers move conveyor belt.
+Flowers move forward at a controlled speed.
+
 # 6.6 3D MODEL AND ASSEMBLY
