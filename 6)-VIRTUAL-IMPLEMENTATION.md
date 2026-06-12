@@ -1,4 +1,10 @@
 # 6.1 3D MODELING
+<img width="748" height="608" alt="image" src="https://github.com/user-attachments/assets/ba0ff30b-e4fe-4314-b51b-b1943c882230" />
+<img width="1280" height="512" alt="image" src="https://github.com/user-attachments/assets/568bd93b-d70b-494e-8bef-e95fa1b70a6a" />
+<img width="385" height="365" alt="image" src="https://github.com/user-attachments/assets/1f2bee4e-f418-4963-a787-57c234581f04" />
+<img width="1087" height="451" alt="image" src="https://github.com/user-attachments/assets/d705445b-bea8-4343-9cb7-98acf0980a70" />
+<img width="1113" height="723" alt="image" src="https://github.com/user-attachments/assets/19eff5f0-23f9-4073-8cca-d1d33abac223" />
+
 # 6.1 CIRCUIT DIAGRAM
 <img width="1600" height="904" alt="WhatsApp Image 2026-06-12 at 11 01 34 AM" src="https://github.com/user-attachments/assets/05afae56-b615-4b4b-a17b-f8b54854ca68" />
 
