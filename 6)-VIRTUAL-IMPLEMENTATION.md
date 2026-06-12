@@ -1,6 +1,5 @@
 # 6.1 3D MODELING
 # 6.1 CIRCUIT DIAGRAM
-
 <img width="1600" height="904" alt="WhatsApp Image 2026-06-12 at 11 01 34 AM" src="https://github.com/user-attachments/assets/f5065952-bc95-4c80-817b-
 479318137869" />
 
